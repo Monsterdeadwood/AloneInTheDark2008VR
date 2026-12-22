@@ -3,7 +3,7 @@
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Alone in the Dark (2008) thread](https://discord.com/channels/747967102895390741/1566374215102496918)**
 >
-> Get the mod and share feedback in the game’s Flat2VR thread.
+> **[Download R24 Meta Preview ZIP](https://github.com/Monsterdeadwood/AloneInTheDark2008VR/releases/download/aitd2008-vr-r24-meta-preview/AITD2008_VR_R24_Meta_Preview.zip)** · [Release notes](https://github.com/Monsterdeadwood/AloneInTheDark2008VR/releases/tag/aitd2008-vr-r24-meta-preview)
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="Alone in the Dark (2008) VR" width="460">
@@ -31,9 +31,10 @@ Reach to the wall with your free hand or bring a bottle up against it. They stop
 
 ## Installation
 
-1. Install **Alone in the Dark (2008)** on PC.
-2. **Put the mod archive next to the game’s `.exe`.** Extract the complete archive there and keep the mod folder intact.
-3. Connect your Quest via Link or Air Link and run **`RUN.bat`** from the extracted mod folder. A preview session lasts up to five minutes.
+1. Install the supported GOG release of **Alone in the Dark (2008)** and start the original game once to create a save.
+2. Extract the full R24 ZIP and keep the preview folder intact.
+3. Connect your Quest via Link or Air Link and select Meta as the active OpenXR runtime.
+4. Open **`RUN.bat`**. If prompted, select the folder containing `AITD.exe`. A preview session lasts up to five minutes.
 
 <a name="screenshots"></a>
 
